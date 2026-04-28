@@ -1,5 +1,13 @@
-## Hi there 👋
+# Hi, I'm Awesh 👋
 
+🎓 CSE (AI & ML) Student at KIIT  
+💻 Skills: Python, Java, DSA, SQL  
+📊 Learning: Machine Learning, Data Science  
+🚀 Projects:  
+- Salary Prediction using Linear Regression  
+
+📫 Connect with me:  
+LinkedIn: (add your link)
 <!--
 **Awesh786-coder/Awesh786-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
