@@ -7,7 +7,7 @@
 - Salary Prediction using Linear Regression  
 
 📫 Connect with me:  
-LinkedIn: (add your link)
+LinkedIn: (https://www.linkedin.com/in/awesh-khan-00680739b?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 <!--
 **Awesh786-coder/Awesh786-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
