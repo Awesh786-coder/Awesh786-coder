@@ -4,7 +4,9 @@
 💻 Skills: Python, Java, DSA, SQL  
 📊 Learning: Machine Learning, Data Science  
 🚀 Projects:  
-- Salary Prediction using Linear Regression  
+- Salary Prediction using Linear Regression
+- Nassau-Candy-Profitability-Analysis
+- Product-Line-Profitability-Analysi
 
 📫 Connect with me:  
 LinkedIn: (https://www.linkedin.com/in/awesh-khan-00680739b?utm_source=share_via&utm_content=profile&utm_medium=member_android)
