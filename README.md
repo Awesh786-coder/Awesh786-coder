@@ -1,7 +1,7 @@
 # Hi, I'm Awesh 👋
 
 🎓 CSE (AI & ML) Student at KIIT  
-💻 Skills: Python, Java, DSA, SQL  
+💻 Skills: Python, Java, DSA, SQL , C . 
 📊 Learning: Machine Learning, Data Science  
 🚀 Projects:  
 - Salary Prediction using Linear Regression
